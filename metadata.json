@@ -1,0 +1,8 @@
+{
+  "name": "Четящото око — Четене на нотификации и push съобщения",
+  "description": "Интерактивно уеб приложение за Gen Z студенти, което тренира критичното четене на телефонни нотификации, FOMO капани, кликбейт, dark patterns и фишинг.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
